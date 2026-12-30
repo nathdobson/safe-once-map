@@ -23,3 +23,7 @@ linreg = "0.2.0"
 tokio = {version = "1.38.0",features = ["rt"]}
 futures = "0.3.30"
 safe-once-async = {path="../safe-once-async", features = ["tokio-rt"]}
+
+# Empty on purpose: without this section, Cargo warns when a workspace that sets its own lints uses
+# this crate.
+[lints]
